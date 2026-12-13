@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Job Registration Form</title>
+</head>
+<body style="background-color: lightblue;">
+
+  <div style="background-color:white; width: 500px; margin: auto; padding: 20px;">
+
+    <h2 style="color: darkblue; text-align: center;">Job Registration Form</h2>
+
+    <form>
+      <table>
+
+        <tr>
+          <td><label for="name">Name:</label></td>
+          <td><input type="text" id="name"></td>
+        </tr>
+
+        <tr>
+          <td><label for="f_name">Father's Name:</label></td>
+          <td><input type="text" id="f_name"></td>
+        </tr>
+
+        <tr>
+          <td><label for="email">Email:</label></td>
+          <td><input type="email" id="email"></td>
+        </tr>
+
+        <tr>
+          <td><label for="dob">Date of Birth:</label></td>
+          <td><input type="date" id="dob"></td>
+        </tr>
+
+        <tr>
+          <td><label>Gender:</label></td>
+          <td>
+            <input type="radio" name="gender" id="male"> <label for="male">Male</label>
+            <input type="radio" name="gender" id="female"> <label for="female">Female</label>
+            <input type="radio" name="gender" id="none"> <label for="none">None</label>
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="country">Country:</label></td>
+          <td>
+            <select id="country">
+              <option>Pakistan</option>
+              <option>India</option>
+              <option>USA</option>
+              <option>UK</option>
+              <option>Other</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="city">City:</label></td>
+          <td><input type="text" id="city"></td>
+        </tr>
+
+        <tr>
+          <td><label for="address">Address:</label></td>
+          <td><textarea id="address" rows="3" cols="22"></textarea></td>
+        </tr>
+
+        <!-- Academic Information -->
+        <tr>
+          <td colspan="2">
+            <h3 style="color: darkblue;">Academic Information</h3>
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="qualification">Highest Qualification:</label></td>
+          <td>
+            <select id="qualification">
+              <option>Matric</option>
+              <option>Intermediate</option>
+              <option>Bachelor's</option>
+              <option>Master's</option>
+              <option>Other</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="degree">Degree / Field of Study:</label></td>
+          <td><input type="text" id="degree"></td>
+        </tr>
+
+        <tr>
+          <td><label for="institute">University / Institute:</label></td>
+          <td><input type="text" id="institute"></td>
+        </tr>
+
+        <tr>
+          <td><label for="year">Passing Year:</label></td>
+          <td><input type="number" id="year" min="1990" max="2030"></td>
+        </tr>
+
+        <tr>
+          <td><label for="cgpa">CGPA / Percentage:</label></td>
+          <td><input type="text" id="cgpa"></td>
+        </tr>
+
+        <tr>
+          <td><label>Skills:</label></td>
+          <td>
+            <input type="checkbox" id="html"> <label for="html">HTML</label>
+            <input type="checkbox" id="css"> <label for="css">CSS</label>
+            <input type="checkbox" id="python"> <label for="python">Python</label>
+            <input type="checkbox" id="cpp"> <label for="cpp">C++</label>
+          </td>
+        </tr>
+
+      </table>
+
+      <br>
+      <button type="submit" style="background-color: green; color: white;">Submit</button>
+      <button type="reset" style="background-color: red; color: white;">Reset</button>
+    </form>
+
+  </div>
+
+</body>
+</html>
